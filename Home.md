@@ -1,10 +1,10 @@
-### **Proyecto 01: Integración de datos externos a fuentes CMP**
+## **Proyecto 01: Integración de datos externos a fuentes CMP**
 
 **Objetivo:** Integrar datos de fuentes descentralizadas del MINSA a través de APIs (u otras interfaces) para relacionarlas, analizarlas y generar de informes oficiales mediante la plataforma "Observatorio".
 
-#### **Fases del Proyecto:**
+### **Fases del Proyecto:**
 
-##### **Fase 1: Análisis y coordinación**
+#### **Fase 1: Análisis y coordinación**
 
 1. **Identificación de fuentes de datos:**
    - Elaborar un listado de centros descentralizados del MINSA, que contengan datos relevantes para el análisis.
@@ -27,7 +27,7 @@
    - Redactar convenios de colaboración que definan responsabilidades, seguridad de la información y confidencialidad.
    - Aprobación legal de los convenios y firma por ambas partes.
 
-##### **Fase 2: Desarrollo e implementación**
+#### **Fase 2: Desarrollo e implementación**
 
 1. **Desarrollo de APIs y conectores:**
    - Implementar las APIs definidas para cada fuente de datos.
@@ -49,7 +49,7 @@
 5. **Despliegue en ambiente de desarrollo:**
    - Desplegar la solución en un ambiente de desarrollo para pruebas integrales y de rendimiento.
 
-##### **Fase 3: Puesta en producción y operación**
+#### **Fase 3: Puesta en producción y operación**
 
 1. **Despliegue en producción:**
    - Migrar la solución al ambiente de producción de forma controlada.
@@ -67,13 +67,13 @@
 
 ---
 
-### **Proyecto 02: Desarrollo del aplicativo "Radar Médico"**
+## **Proyecto 02: Desarrollo del aplicativo "Radar Médico"**
 
 **Objetivo:** Aplicativo reactivo "Radar Médico" con funcionalidades de data entry para generación de data primaria.
 
-#### **Fases del Proyecto:**
+### **Fases del Proyecto:**
 
-##### **Fase 1: Diseño y prototipado**
+#### **Fase 1: Diseño y prototipado**
 
 1. **Definición de requisitos:**
    - Especificar en detalle las funcionalidades de data entry que se implementarán.
@@ -87,7 +87,7 @@
    - Realizar pruebas de usuario con prototipos para identificar mejoras en usabilidad.
    - Optimizar la interfaz para garantizar una experiencia intuitiva.
 
-##### **Fase 2: Desarrollo del backend **
+#### **Fase 2: Desarrollo del backend **
 
 1. **Elección de tecnologías:**
    - Seleccionar lenguaje de programación, framework y base de datos para el backend.
@@ -112,7 +112,7 @@
 6. **Documentación del backend:**
    - Documentar APIs, estructura de código y funcionalidades del backend.
 
-##### **Fase 3: Desarrollo del frontend**
+#### **Fase 3: Desarrollo del frontend**
 
 1. **Elección de tecnologías:**
    - Seleccionar framework o librería de desarrollo frontend (React, Angular, Vue.js).
@@ -132,7 +132,7 @@
 5. **Optimización del rendimiento:**
    - Optimizar código frontend para tiempos de carga rápidos y experiencia fluida.
 
-##### **Fase 4: Pruebas y puesta en producción**
+#### **Fase 4: Pruebas y puesta en producción**
 
 1. **Pruebas de usuario (QA):**
    - Realizar pruebas de usuario para identificar errores y obtener retroalimentación.
@@ -148,12 +148,12 @@
    - Migrar versión final a producción de forma controlada.
    - Brindar soporte técnico.
 
-#### **Consideraciones generales:**
+### **Consideraciones generales:**
 
 - Uso de un sistema de control de versiones y un proceso de CI/CD para automatizar pruebas y despliegue.
 - Documentación clara y concisa para facilitar desarrollo y mantenimiento.
 
-#### **Riesgos y mitigación:**
+### **Riesgos y mitigación:**
 
 - **Riesgos:** Retrasos en datos, dificultades técnicas, falta de recursos, cambios en requisitos.
 - **Mitigación:** Comunicación fluida, contratación estable de personal con experiencia, gestión de riesgos proactiva.
