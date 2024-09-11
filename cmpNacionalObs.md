@@ -92,7 +92,7 @@
    - Realizar pruebas de usuario con prototipos para identificar mejoras en usabilidad.
    - Optimizar la interfaz para garantizar una experiencia intuitiva.
 
-#### **Fase 2: Desarrollo del backend **
+#### **Fase 2: Desarrollo del backend**
 
 1. **Elección de tecnologías:**
    - Seleccionar lenguaje de programación, framework y base de datos para el backend.
