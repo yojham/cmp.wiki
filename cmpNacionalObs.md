@@ -1,4 +1,4 @@
-## **Proyecto 01: Integración de datos externos a fuentes CMP**
+# **Proyecto 01: Integración de datos externos a fuentes CMP**
 
 **Objetivo:** Integrar datos de fuentes descentralizadas del MINSA a través de APIs (u otras interfaces) para relacionarlas, analizarlas y generar de informes oficiales mediante la plataforma "Observatorio".
 
@@ -67,7 +67,7 @@
 
 ---
 
-## **Proyecto 02: Desarrollo del aplicativo "Radar Médico"**
+# **Proyecto 02: Desarrollo del aplicativo "Radar Médico"**
 
 **Objetivo:** Aplicativo reactivo "Radar Médico" con funcionalidades de data entry para generación de data primaria.
 
