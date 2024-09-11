@@ -1,3 +1,8 @@
+`antecedente:`
+<img width="500" alt="Captura de pantalla 2024-09-10 a la(s) 20 18 22" src="https://github.com/user-attachments/assets/514e2fbd-1618-467f-97d2-6dc7b836e161">
+
+
+
 # **Proyecto 01: Integración de datos externos a fuentes CMP**
 
 **Objetivo:** Integrar datos de fuentes descentralizadas del MINSA a través de APIs (u otras interfaces) para relacionarlas, analizarlas y generar de informes oficiales mediante la plataforma "Observatorio".
